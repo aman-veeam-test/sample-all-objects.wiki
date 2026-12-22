@@ -1,1 +1,2 @@
-Welcome to the sample-all-objects wiki!
+# Welcome
+Sample wiki home. See [[Setup]].
